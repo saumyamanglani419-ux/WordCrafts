@@ -1,8 +1,8 @@
 import React from "react";
 import { useParams } from "react-router-dom";
-import { articlesData } from "../data/articlesData";
 import FeaturedBlogCard from "../components/FeaturedBlogCard";
 import LandingPage from "../components/LandingPage";
+import { articlesData } from "../data/ArticlesData";
 
 const CardCategory = () => {
 
